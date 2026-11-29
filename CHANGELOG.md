@@ -24,6 +24,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **gitleaks and dependency review** run on every pull request.
 - CI secrets (none are needed today) come from Doppler over OIDC, never from
   GitHub's encrypted secrets.
+- The GYST callers are re-pinned to `git-your-ship-together` v1.41.0. The CI
+  job that calls `python-ci` now also has `pull-requests: read`. All other
+  permissions are unchanged.
 
 ## [2.3.0] - 2026-08-28
 
