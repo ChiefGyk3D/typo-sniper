@@ -19,7 +19,7 @@
 # Core dependencies
 dnstwist==20250130
 python-whois==0.9.6
-PyYAML==6.0.3
+PyYAML==6.0.4
 
 # Required by dnstwist for DNS resolution. Without it dnstwist silently falls
 # back to socket lookups: no MX or NS records are collected, mxcheck becomes a
@@ -29,7 +29,7 @@ dnspython==2.9.2
 # Public Suffix List for correct registrable-domain splitting. Bundles its data
 # offline (no network at runtime) and is released on the PSL's own cadence, so
 # newly delegated TLDs are handled without a code change. MPL-2.0.
-publicsuffixlist==1.1.2.20261117
+publicsuffixlist==1.1.2.20261122
 
 # Excel support
 openpyxl==3.1.5
